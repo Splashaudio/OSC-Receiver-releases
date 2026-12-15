@@ -16,6 +16,14 @@ A desktop app for receiving and monitoring [OSC](https://opensoundcontrol.stanfo
 - Checks for updates once a day (or from **Check for Updates** at the bottom of the window).
 - Choose the UDP port (default 9000). The app shows this computer's IP address so you know where to send.
 
+## Updates
+
+The app checks for a new version once a day, or when you click **Check for Updates** at the bottom of the window. A new version appears as a strip at the top; nothing interrupts you.
+
+![Update strip in the Mac app](update-strip-mac.png)
+
+_An example: the version number shown here isn't a real release._
+
 ## Downloads
 
 See the [Releases](../../releases) page.
