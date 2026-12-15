@@ -13,6 +13,7 @@ A desktop app for receiving and monitoring [OSC](https://opensoundcontrol.stanfo
 - **Row flash** when a value changes, with an option to flash on every message.
 - Decodes OSC 1.0/1.1 messages and nested bundles, including ints, floats, strings, blobs, timetags, booleans and MIDI.
 - Filter by address, value or sender; separate senders; pause; copy rows; dark, light or system theme.
+- Checks for updates once a day (or from **Check for Updates** at the bottom of the window).
 - Choose the UDP port (default 9000). The app shows this computer's IP address so you know where to send.
 
 ## Downloads

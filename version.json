@@ -1,0 +1,9 @@
+{
+  "version": "1.2.0",
+  "notes": "Update checking, plus links to the Splashaudio website and Support OSC Receiver at the bottom of the app.",
+  "download": {
+    "mac": "https://github.com/Splashaudio/OSC-Receiver-releases/releases/download/v1.2.0/OscReceiver-1.2.0-mac.zip",
+    "windows": "https://github.com/Splashaudio/OSC-Receiver-releases/releases/download/v1.2.0/OscReceiver-1.2.0-win-x64.zip"
+  },
+  "page": "https://github.com/Splashaudio/OSC-Receiver-releases/releases/latest"
+}
